@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="950" viewBox="0 0 1500 950"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#172b40">UML: импорт XLSX с предварительной проверкой</text>
+<rect x="70" y="100" width="260" height="70" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="88" y="136" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Ответственный</text>
+<polyline points="200,170 200,870" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="440" y="100" width="260" height="70" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="458" y="136" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Браузер</text>
+<polyline points="570,170 570,870" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="810" y="100" width="260" height="70" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="828" y="136" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">API / parser</text>
+<polyline points="940,170 940,870" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="1180" y="100" width="260" height="70" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1198" y="136" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">SQLite</text>
+<polyline points="1310,170 1310,870" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="200,240 570,240" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="570,240 558.0262070779625,245.06243845001245 558.0262070779625,234.93756154998755" fill="#78909c"/>
+<text x="208" y="219" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">Выбрать XLSX</text>
+<polyline points="570,330 940,330" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="940,330 928.0262070779625,335.06243845001245 928.0262070779625,324.93756154998755" fill="#78909c"/>
+<text x="578" y="309" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">POST preview</text>
+<polyline points="940,420 1310,420" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1310,420 1298.0262070779625,425.06243845001245 1298.0262070779625,414.93756154998755" fill="#78909c"/>
+<text x="948" y="399" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">Валидация; пробная запись; ROLLBACK</text>
+<polyline points="940,510 570,510" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="570,510 581.9737929220375,504.93756154998755 581.9737929220375,515.0624384500125" fill="#78909c"/>
+<text x="578" y="489" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">Ошибки / предупреждения / token</text>
+<polyline points="200,600 570,600" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="570,600 558.0262070779625,605.0624384500125 558.0262070779625,594.9375615499875" fill="#78909c"/>
+<text x="208" y="579" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">Подтвердить импорт</text>
+<polyline points="570,690 940,690" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="940,690 928.0262070779625,695.0624384500125 928.0262070779625,684.9375615499875" fill="#78909c"/>
+<text x="578" y="669" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">POST commit(token)</text>
+<polyline points="940,780 1310,780" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1310,780 1298.0262070779625,785.0624384500125 1298.0262070779625,774.9375615499875" fill="#78909c"/>
+<text x="948" y="759" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">Транзакция: все строки или откат</text></svg>

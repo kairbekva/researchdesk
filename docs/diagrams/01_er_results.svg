@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#172b40">ER: научные результаты и преподаватели</text>
+<rect x="40" y="115" width="360" height="220" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="151" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">publications</text>
+<polyline points="40,163 400,163" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="195" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="55" y="220" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title, kind, year</text>
+<text x="55" y="245" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">venue, DOI (UNIQUE)</text>
+<text x="55" y="270" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">indexing, status, notes</text>
+<rect x="485" y="140" width="365" height="145" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="503" y="176" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">publication_authors</text>
+<polyline points="485,188 850,188" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="500" y="220" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK publication_id</text>
+<text x="500" y="245" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK employee_id</text>
+<polyline points="400,215 485,215" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="485,215 473.0262070779625,220.06243845001245 473.0262070779625,209.93756154998755" fill="#78909c"/>
+<text x="415" y="197" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="850,215 910,215 910,500 985,500" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="985,500 973.0262070779625,505.06243845001245 973.0262070779625,494.93756154998755" fill="#78909c"/>
+<text x="860" y="197" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">N : 1</text>
+<rect x="40" y="405" width="360" height="220" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="441" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">conferences</text>
+<polyline points="40,453 400,453" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="485" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="55" y="510" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title, date, location</text>
+<text x="55" y="535" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">level, notes</text>
+<rect x="485" y="430" width="365" height="145" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="503" y="466" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">conference_participants</text>
+<polyline points="485,478 850,478" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="500" y="510" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK conference_id</text>
+<text x="500" y="535" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK employee_id</text>
+<polyline points="400,505 485,505" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="485,505 473.0262070779625,510.06243845001245 473.0262070779625,499.93756154998755" fill="#78909c"/>
+<text x="415" y="487" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="850,505 910,505 910,500 985,500" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="985,500 973.0262070779625,505.06243845001245 973.0262070779625,494.93756154998755" fill="#78909c"/>
+<text x="860" y="487" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">N : 1</text>
+<rect x="40" y="695" width="360" height="220" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="731" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">patents</text>
+<polyline points="40,743 400,743" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="775" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="55" y="800" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title, number (UNIQUE)</text>
+<text x="55" y="825" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">date, holder, status, notes</text>
+<rect x="485" y="720" width="365" height="145" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="503" y="756" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">patent_authors</text>
+<polyline points="485,768 850,768" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="500" y="800" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK patent_id</text>
+<text x="500" y="825" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK employee_id</text>
+<polyline points="400,795 485,795" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="485,795 473.0262070779625,800.0624384500125 473.0262070779625,789.9375615499875" fill="#78909c"/>
+<text x="415" y="777" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="850,795 910,795 910,500 985,500" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="985,500 973.0262070779625,505.06243845001245 973.0262070779625,494.93756154998755" fill="#78909c"/>
+<text x="860" y="777" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">N : 1</text>
+<rect x="985" y="390" width="360" height="245" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1003" y="426" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">employees</text>
+<polyline points="985,438 1345,438" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="1000" y="470" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="1000" y="495" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">name, position, degree</text>
+<text x="1000" y="520" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">email, department</text>
+<text x="1000" y="545" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">active (0 / 1)</text>
+<text x="40" y="969" font-family="Arial" font-size="19" font-weight="normal" fill="#172b40">Составные PK исключают повторное включение одного преподавателя в одну запись.</text></svg>

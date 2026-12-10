@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#172b40">UML: классы предметной области</text>
+<rect x="40" y="130" width="360" height="240" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="166" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Преподаватель</text>
+<polyline points="40,178 400,178" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="210" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">id: int</text>
+<text x="55" y="235" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">name: str</text>
+<text x="55" y="260" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">position: str</text>
+<text x="55" y="285" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">active: bool</text>
+<rect x="530" y="100" width="360" height="250" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="548" y="136" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Публикация</text>
+<polyline points="530,148 890,148" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="545" y="180" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">id: int</text>
+<text x="545" y="205" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title: str</text>
+<text x="545" y="230" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">year: int</text>
+<text x="545" y="255" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">status: str</text>
+<rect x="530" y="450" width="360" height="250" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="548" y="486" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Проект</text>
+<polyline points="530,498 890,498" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="545" y="530" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">id: int</text>
+<text x="545" y="555" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">code: str</text>
+<text x="545" y="580" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">start_date: date</text>
+<text x="545" y="605" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">end_date: date</text>
+<rect x="1010" y="450" width="340" height="250" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1028" y="486" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Грант</text>
+<polyline points="1010,498 1350,498" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="1025" y="530" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">id: int</text>
+<text x="1025" y="555" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">number: str</text>
+<text x="1025" y="580" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">amount_minor: int</text>
+<text x="1025" y="605" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">currency: str</text>
+<rect x="40" y="570" width="360" height="260" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="606" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Исследовательская работа</text>
+<polyline points="40,618 400,618" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="650" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">id: int</text>
+<text x="55" y="675" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">student: str</text>
+<text x="55" y="700" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title: str</text>
+<text x="55" y="725" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">year: int</text>
+<polyline points="400,225 530,225" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="405" y="193" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">0..* : 1..*</text>
+<text x="420" y="268" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">авторы</text>
+<polyline points="400,320 465,320 465,550 530,550" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="405" y="408" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">1 : 0..*</text>
+<text x="410" y="442" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">руководит</text>
+<polyline points="890,550 1010,550" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="900" y="523" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">1 : 0..*</text>
+<polyline points="220,370 220,570" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="235" y="458" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">1 : 0..*</text>
+<text x="40" y="905" font-family="Arial" font-size="20" font-weight="normal" fill="#172b40">Концептуальная модель. Реализация использует функции и реляционные таблицы, а не ORM.</text></svg>

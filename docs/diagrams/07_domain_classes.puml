@@ -1,0 +1,36 @@
+@startuml
+class "Преподаватель" as E {
+id: int
+name: str
+position: str
+active: bool
+}
+class "Публикация" as P {
+id: int
+title: str
+year: int
+status: str
+}
+class "Проект" as R {
+id: int
+code: str
+start_date: date
+end_date: date
+}
+class "Грант" as G {
+id: int
+number: str
+amount_minor: int
+currency: str
+}
+class "Исследовательская работа" as S {
+id: int
+student: str
+title: str
+year: int
+}
+E "1..*" -- "0..*" P : авторство
+E "1" -- "0..*" R : руководит
+R "1" -- "0..*" G : финансируется
+E "1" -- "0..*" S : научное руководство
+@enduml

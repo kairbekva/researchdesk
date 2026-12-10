@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1100" viewBox="0 0 1400 1100"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#172b40">ER: проекты, гранты, руководство и доступ</text>
+<rect x="40" y="110" width="360" height="230" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">employees</text>
+<polyline points="40,158 400,158" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="190" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="55" y="215" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">name, position, degree</text>
+<text x="55" y="240" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">email, department, active</text>
+<rect x="525" y="110" width="370" height="245" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="543" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">projects</text>
+<polyline points="525,158 895,158" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="540" y="190" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id, code (UNIQUE)</text>
+<text x="540" y="215" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK leader_id → employees</text>
+<text x="540" y="240" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title, start_date, end_date</text>
+<text x="540" y="265" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">status, notes</text>
+<rect x="1000" y="110" width="350" height="245" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1018" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">grants</text>
+<polyline points="1000,158 1350,158" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="1015" y="190" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id, number (UNIQUE)</text>
+<text x="1015" y="215" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK project_id → projects</text>
+<text x="1015" y="240" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title, funder, amount_minor</text>
+<text x="1015" y="265" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">currency, year, status, notes</text>
+<rect x="525" y="440" width="370" height="160" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="543" y="476" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">project_members</text>
+<polyline points="525,488 895,488" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="540" y="520" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK project_id</text>
+<text x="540" y="545" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK, FK employee_id</text>
+<rect x="40" y="440" width="360" height="245" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="476" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">supervision</text>
+<polyline points="40,488 400,488" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="520" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="55" y="545" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK supervisor_id → employees</text>
+<text x="55" y="570" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">title, student, level, year</text>
+<text x="55" y="595" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">status, notes</text>
+<polyline points="400,200 525,200" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="525,200 513.0262070779625,205.06243845001245 513.0262070779625,194.93756154998755" fill="#78909c"/>
+<text x="420" y="182" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="895,200 1000,200" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1000,200 988.0262070779625,205.06243845001245 988.0262070779625,194.93756154998755" fill="#78909c"/>
+<text x="915" y="182" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="220,340 220,440" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="220,440 214.93756154998755,428.0262070779625 225.06243845001245,428.0262070779625" fill="#78909c"/>
+<text x="230" y="397" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="710,355 710,440" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="710,440 704.9375615499875,428.0262070779625 715.0624384500125,428.0262070779625" fill="#78909c"/>
+<text x="720" y="407" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="400,300 460,300 460,520 525,520" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="525,520 513.0262070779625,525.0624384500125 513.0262070779625,514.9375615499875" fill="#78909c"/>
+<text x="410" y="547" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<rect x="40" y="780" width="360" height="220" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="816" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">users</text>
+<polyline points="40,828 400,828" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="860" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id, username (UNIQUE)</text>
+<text x="55" y="885" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">password_hash, name</text>
+<text x="55" y="910" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">role, active</text>
+<rect x="525" y="780" width="370" height="220" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="543" y="816" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">sessions</text>
+<polyline points="525,828 895,828" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="540" y="860" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK token</text>
+<text x="540" y="885" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK user_id → users</text>
+<text x="540" y="910" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">csrf, expires</text>
+<rect x="1000" y="780" width="350" height="220" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1018" y="816" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">audit</text>
+<polyline points="1000,828 1350,828" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="1015" y="860" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="1015" y="885" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">time (UTC), username</text>
+<text x="1015" y="910" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">action, entity, record_id</text>
+<text x="1015" y="935" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">details</text>
+<polyline points="400,865 525,865" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="525,865 513.0262070779625,870.0624384500125 513.0262070779625,859.9375615499875" fill="#78909c"/>
+<text x="430" y="842" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">1 : N</text>
+<text x="985" y="1042" font-family="Arial" font-size="17" font-weight="normal" fill="#172b40">Журнал без FK: сохраняет историю</text></svg>

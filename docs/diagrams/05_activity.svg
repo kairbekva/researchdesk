@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="1000" viewBox="0 0 1400 1000"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#172b40">UML: деятельность при подготовке отчета</text>
+<circle cx="700" cy="85" r="10" fill="#172b40"/>
+<polyline points="700,95 700,110" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="700,110 694.9375615499875,98.0262070779625 705.0624384500125,98.0262070779625" fill="#78909c"/>
+<rect x="400" y="110" width="600" height="90" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="418" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Выбрать отчетный год</text>
+<rect x="400" y="250" width="600" height="90" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="418" y="286" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Получить записи из SQLite</text>
+<rect x="400" y="390" width="600" height="90" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="418" y="426" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Применить правила показателей</text>
+<rect x="400" y="530" width="600" height="90" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="418" y="566" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Показать сводку и вклад авторов</text>
+<polygon points="700.0,670 940,715.0 700.0,760 460,715.0" fill="#edf5f7" stroke="#006d77"/>
+<text x="478" y="706" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Нужна выгрузка?</text>
+<rect x="60" y="830" width="520" height="90" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="78" y="866" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Сформировать CSV</text>
+<rect x="820" y="830" width="520" height="90" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="838" y="866" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Печать / PDF браузера</text>
+<polyline points="700,200 700,250" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="700,250 694.9375615499875,238.02620707796248 705.0624384500125,238.02620707796248" fill="#78909c"/>
+<polyline points="700,340 700,390" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="700,390 694.9375615499875,378.0262070779625 705.0624384500125,378.0262070779625" fill="#78909c"/>
+<polyline points="700,480 700,530" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="700,530 694.9375615499875,518.0262070779625 705.0624384500125,518.0262070779625" fill="#78909c"/>
+<polyline points="700,620 700,670" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="700,670 694.9375615499875,658.0262070779625 705.0624384500125,658.0262070779625" fill="#78909c"/>
+<polyline points="460,715 320,715 320,830" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="320,830 314.93756154998755,818.0262070779625 325.06243845001245,818.0262070779625" fill="#78909c"/>
+<text x="330" y="698" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">CSV</text>
+<polyline points="940,715 1080,715 1080,830" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1080,830 1074.9375615499875,818.0262070779625 1085.0624384500125,818.0262070779625" fill="#78909c"/>
+<text x="1020" y="698" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">Печать</text>
+<polyline points="320,920 320,950 700,950" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="700,950 688.0262070779625,955.0624384500125 688.0262070779625,944.9375615499875" fill="#78909c"/>
+<polyline points="1080,920 1080,950 700,950" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="700,950 711.9737929220375,944.9375615499875 711.9737929220375,955.0624384500125" fill="#78909c"/>
+<circle cx="700" cy="950" r="10" fill="#172b40"/>
+<text x="50" y="988" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">После просмотра можно завершить работу без выгрузки. Полная ветвь приведена в PlantUML.</text></svg>

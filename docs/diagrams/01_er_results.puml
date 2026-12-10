@@ -1,0 +1,62 @@
+@startuml
+hide circle
+entity employees {
+* id : INTEGER <<PK>>
+name : TEXT
+position : TEXT
+degree : TEXT
+email : TEXT
+department : TEXT
+active : INTEGER
+}
+entity publications {
+* id : INTEGER <<PK>>
+title : TEXT
+kind : TEXT
+year : INTEGER
+venue : TEXT
+doi : TEXT <<UQ>>
+indexing : TEXT
+status : TEXT
+notes : TEXT
+}
+entity publication_authors {
+* publication_id : INTEGER <<PK,FK>>
+* employee_id : INTEGER <<PK,FK>>
+}
+entity conferences {
+* id : INTEGER <<PK>>
+title : TEXT
+date : TEXT
+location : TEXT
+level : TEXT
+}
+entity conference_participants {
+* conference_id : INTEGER <<PK,FK>>
+* employee_id : INTEGER <<PK,FK>>
+}
+entity patents {
+* id : INTEGER <<PK>>
+title : TEXT
+number : TEXT <<UQ>>
+date : TEXT
+holder : TEXT
+status : TEXT
+}
+entity patent_authors {
+* patent_id : INTEGER <<PK,FK>>
+* employee_id : INTEGER <<PK,FK>>
+}
+publications ||--o{
+publication_authors
+employees ||--o{
+publication_authors
+conferences ||--o{
+conference_participants
+employees ||--o{
+conference_participants
+patents ||--o{
+patent_authors
+employees ||--o{
+patent_authors
+@enduml

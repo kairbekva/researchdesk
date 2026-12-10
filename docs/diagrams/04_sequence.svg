@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="950" viewBox="0 0 1400 950"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#172b40">UML: последовательность сохранения публикации</text>
+<rect x="50" y="110" width="250" height="75" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="68" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Пользователь</text>
+<polyline points="175,185 175,900" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="390" y="110" width="250" height="75" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="408" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Браузер</text>
+<polyline points="515,185 515,900" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="740" y="110" width="250" height="75" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="758" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">Handler / save()</text>
+<polyline points="865,185 865,900" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<rect x="1090" y="110" width="250" height="75" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1108" y="146" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">SQLite</text>
+<polyline points="1215,185 1215,900" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<polyline points="175,240 515,240" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="515,240 503.0262070779625,245.06243845001245 503.0262070779625,234.93756154998755" fill="#78909c"/>
+<text x="190" y="230" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">Заполнить карточку</text>
+<polyline points="515,330 865,330" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="865,330 853.0262070779625,335.06243845001245 853.0262070779625,324.93756154998755" fill="#78909c"/>
+<text x="530" y="320" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">POST + cookie + CSRF</text>
+<polyline points="865,425 1010,425 1010,465 865,465" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="865,465 876.9737929220375,459.93756154998755 876.9737929220375,470.06243845001245" fill="#78909c"/>
+<text x="700" y="413" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">Проверить роль и поля</text>
+<polyline points="865,520 1215,520" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1215,520 1203.0262070779625,525.0624384500125 1203.0262070779625,514.9375615499875" fill="#78909c"/>
+<text x="880" y="510" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">INSERT publications</text>
+<polyline points="865,610 1215,610" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1215,610 1203.0262070779625,615.0624384500125 1203.0262070779625,604.9375615499875" fill="#78909c"/>
+<text x="880" y="600" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">INSERT authors + audit</text>
+<polyline points="865,700 1215,700" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1215,700 1203.0262070779625,705.0624384500125 1203.0262070779625,694.9375615499875" fill="#78909c"/>
+<text x="880" y="690" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">COMMIT / ROLLBACK</text>
+<polyline points="865,790 515,790" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<polygon points="515,790 526.9737929220375,784.9375615499875 526.9737929220375,795.0624384500125" fill="#78909c"/>
+<text x="530" y="780" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">200 + id / 400, 403, 409</text>
+<polyline points="515,865 175,865" fill="none" stroke="#78909c" stroke-width="2" stroke-dasharray="7 5"/>
+<polygon points="175,865 186.97379292203752,859.9375615499875 186.97379292203752,870.0624384500125" fill="#78909c"/>
+<text x="190" y="855" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">Обновить реестр / ошибка</text></svg>

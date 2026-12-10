@@ -1,0 +1,55 @@
+﻿ResearchDesk — вариант 9
+Проверка: 9 декабря 2026 года.
+Команда: python -m unittest discover -s tests -v
+Тесты используют отдельную временную базу данных.
+
+test_01_integrity (test_app.ResearchDeskTests.test_01_integrity) ... ok
+test_02_report_deduplication (test_app.ResearchDeskTests.test_02_report_deduplication) ... ok
+test_03_crud (test_app.ResearchDeskTests.test_03_crud) ... ok
+test_04_viewer_cannot_write (test_app.ResearchDeskTests.test_04_viewer_cannot_write) ... ok
+test_05_editor_cannot_manage_users (test_app.ResearchDeskTests.test_05_editor_cannot_manage_users) ... ok
+test_06_csrf (test_app.ResearchDeskTests.test_06_csrf) ... ok
+test_07_duplicate_doi (test_app.ResearchDeskTests.test_07_duplicate_doi) ... ok
+test_08_foreign_key_restrict (test_app.ResearchDeskTests.test_08_foreign_key_restrict) ... ok
+test_09_invalid_relation_rolls_back (test_app.ResearchDeskTests.test_09_invalid_relation_rolls_back) ... ok
+test_10_invalid_year (test_app.ResearchDeskTests.test_10_invalid_year) ... ok
+test_11_reversed_dates (test_app.ResearchDeskTests.test_11_reversed_dates) ... ok
+test_12_exact_money (test_app.ResearchDeskTests.test_12_exact_money) ... ok
+test_13_filters (test_app.ResearchDeskTests.test_13_filters) ... ok
+test_14_csv_formula_escape (test_app.ResearchDeskTests.test_14_csv_formula_escape) ... ok
+test_15_backup (test_app.ResearchDeskTests.test_15_backup) ... ok
+test_16_last_admin (test_app.ResearchDeskTests.test_16_last_admin) ... ok
+test_17_anonymous (test_app.ResearchDeskTests.test_17_anonymous) ... ok
+test_18_host_origin (test_app.ResearchDeskTests.test_18_host_origin) ... ok
+test_19_search_cyrillic (test_app.ResearchDeskTests.test_19_search_cyrillic) ... ok
+test_20_no_password_exposure (test_app.ResearchDeskTests.test_20_no_password_exposure) ... ok
+test_21_empty_authors (test_app.ResearchDeskTests.test_21_empty_authors) ... ok
+test_22_money_reject_negative (test_app.ResearchDeskTests.test_22_money_reject_negative) ... ok
+test_23_all_modules_read (test_app.ResearchDeskTests.test_23_all_modules_read) ... ok
+test_24_project_intersection (test_app.ResearchDeskTests.test_24_project_intersection) ... ok
+test_25_logout (test_app.ResearchDeskTests.test_25_logout) ... ok
+test_26_teacher_scope (test_features.VersionTwoTests.test_26_teacher_scope) ... ok
+test_27_cannot_impersonate_author (test_features.VersionTwoTests.test_27_cannot_impersonate_author) ... ok
+test_28_workflow_report (test_features.VersionTwoTests.test_28_workflow_report) ... ok
+test_29_return_and_resubmit (test_features.VersionTwoTests.test_29_return_and_resubmit) ... ok
+test_30_no_teacher_approval_or_double_submit (test_features.VersionTwoTests.test_30_no_teacher_approval_or_double_submit) ... ok
+test_31_stale_version (test_features.VersionTwoTests.test_31_stale_version) ... ok
+test_32_attachments_and_backup (test_features.VersionTwoTests.test_32_attachments_and_backup) ... ok
+test_33_invalid_attachment (test_features.VersionTwoTests.test_33_invalid_attachment) ... ok
+test_34_file_scope_and_delete (test_features.VersionTwoTests.test_34_file_scope_and_delete) ... ok
+test_35_immutable_report (test_features.VersionTwoTests.test_35_immutable_report) ... ok
+test_36_trends_and_personal_report (test_features.VersionTwoTests.test_36_trends_and_personal_report) ... ok
+test_37_preview_commit_replay (test_features.VersionTwoTests.test_37_preview_commit_replay) ... ok
+test_38_import_error_no_changes (test_features.VersionTwoTests.test_38_import_error_no_changes) ... ok
+test_39_import_duplicate_ack_and_transaction (test_features.VersionTwoTests.test_39_import_duplicate_ack_and_transaction) ... ok
+test_40_import_permissions (test_features.VersionTwoTests.test_40_import_permissions) ... ok
+test_41_reapproval_after_manager_edit (test_features.VersionTwoTests.test_41_reapproval_after_manager_edit) ... ok
+test_42_migration_idempotence (test_features.VersionTwoTests.test_42_migration_idempotence) ... ok
+test_43_late_conflict_rolls_back_import (test_features.VersionTwoTests.test_43_late_conflict_rolls_back_import) ... ok
+test_44_review_listing_scope (test_features.VersionTwoTests.test_44_review_listing_scope) ... ok
+test_45_bundled_excel_examples (test_features.VersionTwoTests.test_45_bundled_excel_examples) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 31.950s
+
+OK

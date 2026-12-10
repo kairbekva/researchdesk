@@ -1,0 +1,19 @@
+@startuml
+actor Ответственный
+participant Браузер
+participant API
+database SQLite
+Ответственный -> Браузер : выбрать XLSX
+Браузер -> API : preview
+API -> SQLite : SAVEPOINT; проверки
+API -> SQLite : ROLLBACK предпросмотра
+API --> Браузер : ошибки, предупреждения, token
+Ответственный -> Браузер : подтвердить
+Браузер -> API : commit(token)
+API -> SQLite : claim token + INSERT всей партии
+alt все строки корректны
+API -> SQLite : COMMIT
+else конфликт
+API -> SQLite : ROLLBACK
+end
+@enduml

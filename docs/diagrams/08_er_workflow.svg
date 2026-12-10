@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1500" height="1100" viewBox="0 0 1500 1100"><rect width="100%" height="100%" fill="white"/>
+<text x="40" y="55" font-family="Arial" font-size="30" font-weight="bold" fill="#172b40">ER: согласование, файлы, архив и импорт</text>
+<rect x="40" y="130" width="380" height="250" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="166" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">users</text>
+<polyline points="40,178 420,178" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="210" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="55" y="235" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK employee_id → employees</text>
+<text x="55" y="260" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">role: admin/editor/viewer/teacher</text>
+<text x="55" y="285" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">username, password_hash, active</text>
+<rect x="550" y="130" width="390" height="270" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="568" y="166" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">workflow</text>
+<polyline points="550,178 940,178" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="565" y="210" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="565" y="235" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">entity + record_id (UNIQUE)</text>
+<text x="565" y="260" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK owner_id → users</text>
+<text x="565" y="285" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">state, comment, version</text>
+<rect x="1060" y="130" width="390" height="250" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1078" y="166" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">review_events</text>
+<polyline points="1060,178 1450,178" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="1075" y="210" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="1075" y="235" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK workflow_id → workflow</text>
+<text x="1075" y="260" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK actor_id → users</text>
+<text x="1075" y="285" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">action, comment, created_at</text>
+<rect x="550" y="520" width="390" height="280" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="568" y="556" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">attachments</text>
+<polyline points="550,568 940,568" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="565" y="600" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="565" y="625" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK workflow_id → workflow</text>
+<text x="565" y="650" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK uploaded_by → users</text>
+<text x="565" y="675" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">filename, mime, content BLOB</text>
+<text x="565" y="700" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">sha256, created_at</text>
+<rect x="40" y="700" width="390" height="250" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="58" y="736" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">snapshots</text>
+<polyline points="40,748 430,748" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="55" y="780" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK id</text>
+<text x="55" y="805" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK created_by → users</text>
+<text x="55" y="830" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">year, title, payload, sha256</text>
+<text x="55" y="855" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">created_at; UPDATE/DELETE denied</text>
+<rect x="1060" y="700" width="390" height="250" fill="#edf5f7" stroke="#006d77" stroke-width="2"/>
+<text x="1078" y="736" font-family="Arial" font-size="21" font-weight="bold" fill="#172b40">import_batches</text>
+<polyline points="1060,748 1450,748" fill="none" stroke="#78909c" stroke-width="2"/>
+<text x="1075" y="780" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">PK token</text>
+<text x="1075" y="805" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">FK user_id → users</text>
+<text x="1075" y="830" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">entity, payload, expires</text>
+<text x="1075" y="855" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">committed (0/1)</text>
+<polyline points="420,240 550,240" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="550,240 538.0262070779625,245.06243845001245 538.0262070779625,234.93756154998755" fill="#78909c"/>
+<text x="450" y="223" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="940,240 1060,240" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="1060,240 1048.0262070779625,245.06243845001245 1048.0262070779625,234.93756154998755" fill="#78909c"/>
+<text x="970" y="223" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="740,400 740,520" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="740,520 734.9375615499875,508.0262070779625 745.0624384500125,508.0262070779625" fill="#78909c"/>
+<text x="755" y="468" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">1 : N</text>
+<polyline points="230,380 230,700" fill="none" stroke="#78909c" stroke-width="2"/>
+<polygon points="230,700 224.93756154998755,688.0262070779625 235.06243845001245,688.0262070779625" fill="#78909c"/>
+<text x="245" y="548" font-family="Arial" font-size="18" font-weight="normal" fill="#172b40">1 : N</text>
+<text x="40" y="1030" font-family="Arial" font-size="20" font-weight="normal" fill="#172b40">entity + record_id: логическая ссылка на научный реестр; удаление обслуживают триггеры.</text></svg>

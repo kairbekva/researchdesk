@@ -1,0 +1,68 @@
+@startuml
+hide circle
+entity employees {
+* id : INTEGER <<PK>>
+}
+entity projects {
+* id : INTEGER <<PK>>
+code : TEXT <<UQ>>
+leader_id : INTEGER <<FK>>
+start_date : TEXT
+end_date : TEXT
+status : TEXT
+}
+entity project_members {
+* project_id : INTEGER <<PK,FK>>
+* employee_id : INTEGER <<PK,FK>>
+}
+entity grants {
+* id : INTEGER <<PK>>
+number : TEXT <<UQ>>
+project_id : INTEGER <<FK>>
+amount_minor : INTEGER
+currency : TEXT
+year : INTEGER
+}
+entity supervision {
+* id : INTEGER <<PK>>
+supervisor_id : INTEGER <<FK>>
+student : TEXT
+title : TEXT
+level : TEXT
+year : INTEGER
+}
+entity users {
+* id : INTEGER <<PK>>
+username : TEXT <<UQ>>
+password_hash : TEXT
+role : TEXT
+active : INTEGER
+}
+entity sessions {
+* token : TEXT <<PK>>
+user_id : INTEGER <<FK>>
+csrf : TEXT
+expires : REAL
+}
+entity audit {
+* id : INTEGER <<PK>>
+time : TEXT
+username : TEXT
+action : TEXT
+entity : TEXT
+record_id : INTEGER
+details : TEXT
+}
+employees ||--o{
+projects : leader_id
+employees ||--o{
+project_members
+projects ||--o{
+project_members
+projects ||--o{
+grants
+employees ||--o{
+supervision
+users ||--o{
+sessions
+@enduml

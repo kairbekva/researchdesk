@@ -1,0 +1,26 @@
+@startuml
+actor "Пользователь" as U
+participant "Браузер" as B
+participant "Handler / save()" as H
+database SQLite as D
+U -> B : Заполнить форму
+B -> H : POST /api/publications
+cookie + X-CSRF-Token + JSON
+H -> H : Проверка сессии, роли, CSRF
+Валидация полей
+alt Доступ и данные корректны
+H -> D : INSERT publications
+H -> D : INSERT publication_authors
+INSERT audit
+alt Ограничения соблюдены
+H -> D : COMMIT
+H --> B : 200 {id}
+B --> U : Обновленный реестр
+else Нарушена связь или уникальность
+H -> D : ROLLBACK
+H --> B : 409 + сообщение
+end
+else Ошибка доступа или полей
+H --> B : 400 / 401 / 403
+end
+@enduml

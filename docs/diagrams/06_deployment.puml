@@ -1,0 +1,18 @@
+@startuml
+node "Локальный компьютер" {
+node "Браузер" as B {
+artifact "index.html / app.js / style.css"
+}
+node "Python 3.10+" as P {
+component "ThreadingHTTPServer" as HTTP
+component "Handler" as Handler
+component "validate / save / report" as Logic
+HTTP --> Handler
+Handler --> Logic
+}
+database "SQLite
+data/research.db" as DB
+B --> HTTP : HTTP 127.0.0.1:8765
+Logic --> DB : SQL + транзакции
+}
+@enduml

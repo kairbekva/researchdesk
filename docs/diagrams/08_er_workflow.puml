@@ -1,0 +1,53 @@
+@startuml
+entity users {
+* id : INTEGER <<PK>>
+employee_id : INTEGER <<FK>>
+role : TEXT
+}
+entity workflow {
+* id : INTEGER <<PK>>
+entity : TEXT
+record_id : INTEGER
+owner_id : INTEGER <<FK>>
+state : TEXT
+version : INTEGER
+}
+entity attachments {
+* id : INTEGER <<PK>>
+workflow_id : INTEGER <<FK>>
+uploaded_by : INTEGER <<FK>>
+content : BLOB
+sha256 : TEXT
+}
+entity review_events {
+* id : INTEGER <<PK>>
+workflow_id : INTEGER <<FK>>
+actor_id : INTEGER <<FK>>
+}
+entity snapshots {
+* id : INTEGER <<PK>>
+created_by : INTEGER <<FK>>
+payload : TEXT
+sha256 : TEXT
+}
+entity import_batches {
+* token : TEXT <<PK>>
+user_id : INTEGER <<FK>>
+payload : TEXT
+committed : INTEGER
+}
+users ||--o{
+workflow
+users ||--o{
+attachments
+users ||--o{
+review_events
+users ||--o{
+snapshots
+users ||--o{
+import_batches
+workflow ||--o{
+attachments
+workflow ||--o{
+review_events
+@enduml
